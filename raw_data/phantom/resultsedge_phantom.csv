@@ -1,0 +1,9 @@
+ ,Image,ROI,MaxGradient
+1,phantom.tif,0_128,128
+2,phantom.tif,192_128,64
+3,phantom.tif,255_128,127
+4,phantom.tif,64_128,64
+5,phantom.tif,32_128,96
+6,phantom.tif,224_128,96
+7,phantom.tif,96_128,32
+8,phantom.tif,160_128,32

@@ -1,0 +1,10 @@
+ ,Area,Mean,StdDev,Min,Max,Image,ROI
+1,2828,192,0,192,192,phantom.tif,192
+2,2828,224,0,224,224,phantom.tif,224
+3,2828,32,0,32,32,phantom.tif,32
+4,2828,96,0,96,96,phantom.tif,96
+5,2828,255,0,255,255,phantom.tif,255
+6,2828,64,0,64,64,phantom.tif,64
+7,2828,160,0,160,160,phantom.tif,160
+8,2828,128,0,128,128,phantom.tif,128
+9,2828,0,0,0,0,phantom.tif,0

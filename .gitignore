@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Database
+database/*.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Project structure
+tree.txt
+
+# Processed data
+processed_data/gaussian/
+processed_data/mean/
+processed_data/median/
+processed_data/cnn/
+
+# RDUNet model
+external/rdunet/model_gray.pth
+
+# Tests
+tests/
+
+# Debug
+debug.py
+
+# In progress
+results/
+plots/
+analysis/
+database/queries.py
